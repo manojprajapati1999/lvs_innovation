@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "657139142027",
+    "project_id": "lvs-innovation",
+    "storage_bucket": "lvs-innovation.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:657139142027:android:f3ba4c23281277b724f38e",
+        "android_client_info": {
+          "package_name": "com.demo.lvs_innovation"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "657139142027-8rtkfrc7alnrjnj2dhlrb8ah4gqjkqh9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.demo.lvs_innovation",
+            "certificate_hash": "ccf3b014cad47f7f5e86941243d06d44b1ece99a"
+          }
+        },
+        {
+          "client_id": "657139142027-gurt67t5j1n343qfj0fo1s7s36rqeqpi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZANVdGWc3FNIN7x2iin17UgfZiLsc74k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "657139142027-gurt67t5j1n343qfj0fo1s7s36rqeqpi.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "657139142027-3gv80e688v8k6c34g89d53rblomjb5hk.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.demo.lvsInnovation"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
