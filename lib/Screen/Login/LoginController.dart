@@ -29,13 +29,15 @@ class LoginController extends GetxController {
     isGoogleLoading = true;
     update();
     try {
-      // Initialize the sign-in instance
-      await GoogleSignIn.instance.initialize();
+      // Initialize the sign-in instance with the serverClientId (Web Client ID)
+      await GoogleSignIn.instance.initialize(
+        serverClientId: '657139142027-gurt67t5j1n343qfj0fo1s7s36rqeqpi.apps.googleusercontent.com',
+      );
 
       // Trigger the interactive sign-in flow
       final GoogleSignInAccount googleUser = await GoogleSignIn.instance.authenticate();
 
-      // authentication tokens (ID token)
+      // Obtain authentication tokens (ID token) from the account
       final GoogleSignInAuthentication googleAuth = googleUser.authentication;
 
       // Create a credential using the ID token (sufficient for Firebase Google Auth)
